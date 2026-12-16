@@ -1,6 +1,6 @@
 # Motor Viral
 
-[![Motor Viral: un tema tuyo se convierte en un short de 1 minuto](guia/assets/banner-es.jpg)](https://inematds.github.io/video-mviral/guia/es/)
+[![Motor Viral: un tema tuyo se convierte en un short de 1 minuto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-mviral/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,14 +16,14 @@
 
 ## 📖 Guía de uso
 
-Guía completa, sin nada técnico: **https://inematds.github.io/video-mviral/guia/es/**
+Guía completa, sin nada técnico: **https://linnoff88-dev.github.io/arckhe-video-mviral/guia/es/**
 
 ## Para empezar sin programar
 
 Abre Codex o Claude Code en una carpeta vacía, pega el pedido y cambia el tema:
 
 ```text
-Quiero hacer un short vertical de historia, de alrededor de 1 minuto, con el kit Motor Viral: https://github.com/inematds/video-mviral
+Quiero hacer un short vertical de historia, de alrededor de 1 minuto, con el kit Motor Viral: https://github.com/linnoff88-dev/arckhe-video-mviral
 
 Mi tema: [escribe aquí el asunto, o bórralo y sugiéreme tres casos reales]
 
@@ -60,7 +60,7 @@ Usa solo mi suscripción, sin ningún servicio pagado aparte. No copies personaj
 ### Descargar y ver cómo funciona
 
 ```bash
-git clone https://github.com/inematds/video-mviral.git
+git clone https://github.com/linnoff88-dev/arckhe-video-mviral.git
 cd video-mviral
 node ferramentas/render.mjs motor --largura 270 --altura 480 --saida saida/exemplo
 ```
@@ -111,4 +111,4 @@ Quién lo hace: 🧠 tú con la IA · ⚙️ script · 🤖 Codex o Claude Code.
 
 MIT ([LICENSE](LICENSE)). three.js mantiene su propia licencia.
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://arckhe

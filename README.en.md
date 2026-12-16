@@ -1,6 +1,6 @@
 # Motor Viral
 
-[![Motor Viral: your topic becomes a 1-minute short](guia/assets/banner-en.jpg)](https://inematds.github.io/video-mviral/guia/en/)
+[![Motor Viral: your topic becomes a 1-minute short](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-video-mviral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,14 +16,14 @@
 
 ## 📖 User guide
 
-Full guide, with nothing technical: **https://inematds.github.io/video-mviral/guia/en/**
+Full guide, with nothing technical: **https://linnoff88-dev.github.io/arckhe-video-mviral/guia/en/**
 
 ## Getting started without coding
 
 Open Codex or Claude Code in an empty folder, paste the request, and change the topic:
 
 ```text
-I want to make a vertical story short, about 1 minute long, with the Motor Viral kit: https://github.com/inematds/video-mviral
+I want to make a vertical story short, about 1 minute long, with the Motor Viral kit: https://github.com/linnoff88-dev/arckhe-video-mviral
 
 My topic: [write your subject here, or delete this and suggest three real cases]
 
@@ -60,7 +60,7 @@ Use only my subscription, with no outside paid service. Don't copy characters, s
 ### Download and see it work
 
 ```bash
-git clone https://github.com/inematds/video-mviral.git
+git clone https://github.com/linnoff88-dev/arckhe-video-mviral.git
 cd video-mviral
 node ferramentas/render.mjs motor --largura 270 --altura 480 --saida saida/exemplo
 ```
@@ -111,4 +111,4 @@ Who does it: 🧠 you with the AI · ⚙️ script · 🤖 Codex or Claude Code.
 
 MIT ([LICENSE](LICENSE)). three.js keeps its own license.
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://arckhe

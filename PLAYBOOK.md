@@ -73,7 +73,7 @@ Você vai criar mais estes, com o nome que escolher no lugar de `minha`:
 ### Passo 1. Pegar o kit e confirmar que desenha (⚙️)
 
 ```bash
-git clone https://github.com/inematds/video-mviral.git
+git clone https://github.com/linnoff88-dev/arckhe-video-mviral.git
 cd video-mviral
 node ferramentas/render.mjs motor --largura 270 --altura 480 --fps 4 --trabalhadores 1 --saida saida/primeiro
 ```

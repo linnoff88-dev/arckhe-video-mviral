@@ -22,7 +22,7 @@ Você escreve um MOTOR reutilizável e a primeira história dele. Trabalhe só d
 - As mortes são mostradas com respeito: uma vela por cama que se apaga. Sem sangue, sem corpo exposto (na autópsia, só lençol coberto).
 - Câmera contínua: voa de um lugar a outro, atravessa portas, gira, aproxima. No máximo 3 cortes secos. Algo muda no quadro a cada 1 a 2 s. Nunca parada por mais de 1 s, sem tremor.
 - Legenda: 1 a 3 palavras por vez, fonte grossa branca com contorno preto (~74 px), centrada em y≈1270, sincronizada por palavra. Nunca sobre um rosto. Texto com acento correto.
-- Marca discreta "INEMA.CLUB" pequena no topo, opacidade ~0,55. Sem cartão final, sem CTA.
+- Marca discreta "ARCKHÉ AI" pequena no topo, opacidade ~0,55. Sem cartão final, sem CTA.
 - Área segura: nada essencial acima de y=200, abaixo de y=1560 nem à direita de x=950.
 
 ## História, plano a plano

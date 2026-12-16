@@ -34,7 +34,7 @@ export function legendar(c,palavras,t,estilo={}){
     let x=-largura/2
     linha.forEach((s,i)=>{
       c.strokeText(s,x,y)
-      c.fillStyle=indice++===w.indice?(estilo.destaque||'#FACC15'):'white'
+      c.fillStyle=indice++===w.indice?(estilo.destaque||'#6C67BD'):'white'
       c.fillText(s,x,y);x+=larguras[i]+esp
     })
     c.restore()
